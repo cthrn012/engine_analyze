@@ -146,9 +146,9 @@ dependencies = [
 
 [[package]]
 name = "ibapi"
-version = "5.7.0"
+version = "6.2.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "5aa41c8edb238cad9b66343b301c8ca06bfe793c60e92d7e080fedef94823556"
+checksum = "b3a8ec59d733f0275dff6cad08285968da897c85928ba50952b35558b2ebe823"
 dependencies = [
  "byteorder",
  "crossbeam",
